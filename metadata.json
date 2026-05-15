@@ -1,0 +1,8 @@
+{
+  "name": "穿越情缘: 江湖无限流 (Ultimate Edition)",
+  "description": "An immersive AI-driven wuxia RPG where you play as a modern soul transported to the Southern Song Dynasty. Navigate complex social webs, master martial arts, and find romance through dynamic, player-driven storytelling powered by Gemini.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
